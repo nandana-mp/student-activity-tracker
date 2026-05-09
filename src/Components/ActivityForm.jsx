@@ -66,7 +66,7 @@ function AddActivity() {
           </button>
         </form>
 
-        {/* 👇 LINK TO ACTIVITY LIST */}
+        
         <div className="link" style={{ marginTop: "15px" }}>
           <Link to="/activitylist">View Activity List</Link>
         </div>
