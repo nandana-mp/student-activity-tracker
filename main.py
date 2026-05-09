@@ -28,11 +28,6 @@ class ActivityCreate(BaseModel):
     hours: int
 
 
-# ------------------ HOME ------------------
-@app.get("/")
-def home():
-    return {"message": "Welcome to Student Activity Tracker "}
-
 
 # ------------------ ADD ACTIVITY ------------------
 
@@ -96,3 +91,9 @@ def get_summary():
         "total_hours": total_hours,
         "most_active_user": most_active_user
     }
+    
+    
+
+# @app.get("/")
+# def index():
+#     return {"message": "Welcome to Student Activity Tracker "}    
